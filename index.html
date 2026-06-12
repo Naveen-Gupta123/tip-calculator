@@ -9,8 +9,15 @@
 <body>
     <div class="calculator-box">
         <h1>Tip & Split Calc</h1>
+
+        <label for="currency">Select Currency</label>
+        <select id="currency">
+            <option value="$">USD ($)</option>
+            <option value="€">EUR (€)</option>
+            <option value="£">GBP (£)</option>
+        </select>
         
-        <label for="bill">Total Bill ($)</label>
+        <label for="bill">Total Bill</label>
         <input type="number" id="bill" placeholder="0.00" min="0">
 
         <label for="tip">Tip Percentage (%)</label>
@@ -18,13 +25,19 @@
             <option value="0.10">10% (Good)</option>
             <option value="0.15" selected>15% (Great)</option>
             <option value="0.20">20% (Amazing)</option>
+            <option value="0.0">0% (Custom/None)</option>
         </select>
+
+        <label for="customTip">Or Custom Tip (%)</label>
+        <input type="number" id="customTip" placeholder="e.g. 12" min="0">
 
         <label for="people">Number of People</label>
         <input type="number" id="people" value="1" min="1">
 
         <div class="result" id="totalPerPerson">$0.00</div>
         <p class="result-label">per person</p>
+
+        <button id="resetBtn" class="reset-button">Clear Calculator</button>
     </div>
     <script src="script.js"></script>
 </body>
